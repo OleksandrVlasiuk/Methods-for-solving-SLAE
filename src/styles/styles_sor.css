@@ -1,0 +1,82 @@
+.tab-pane .tab-header-area .tab {
+    -fx-background-color: #A79277; /* Зелений колір при активній вкладці */
+    -fx-background-insets: 0 0 -1 0, 0, 1, 2;
+    -fx-padding: 5 10 5 10;
+    -fx-text-fill: black; /* Колір тексту */
+    -fx-font-size: 14px; /* Розмір тексту */
+}
+
+.tab-pane .tab-header-area .tab:selected {
+    -fx-background-color: #D1BB9E; /* Синій колір при активній вкладці */
+    -fx-text-fill: black; /* Колір тексту */
+}
+
+.tab-pane .tab-header-area .tab:selected .focus-indicator {
+    -fx-color: transparent; /* Видалити синю рамку для активної вкладки */
+}
+
+.tab-content {
+    -fx-background-color: #D1BB9E;
+}
+
+.radio-button {
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-text-fill: #333;
+    -fx-padding: 10px;
+    -fx-border-color: #6F4E37;
+    -fx-border-width: 1px;
+    -fx-border-radius: 3px;
+    -fx-background-color: white;
+}
+
+.radio-button:selected {
+    -fx-background-color: #ECB176;
+    -fx-text-fill: white;
+}
+
+.radio-button-box {
+    -fx-padding: 0px;
+    -fx-spacing: 7px;
+    -fx-alignment: center;
+}
+
+.text-area {
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-text-fill: #333;
+    -fx-padding: 10px;
+    -fx-border-color: #6F4E37;
+    -fx-border-width: 1px;
+    -fx-border-radius: 3px;
+}
+
+.button {
+    -fx-background-color: #6F4E37;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10px;
+    -fx-border-radius: 5px;
+}
+
+.button:hover {
+    -fx-background-color: #A67B5B;
+}
+
+.input-field {
+    -fx-padding: 5px;
+    -fx-border-color: #6F4E37;
+    -fx-border-width: 1px;
+    -fx-border-radius: 3px;
+}
+
+.label {
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-text-fill: #333;
+}
+
+.error-label {
+    -fx-alignment: center; /* Центрування вмісту */
+    -fx-text-alignment: center; /* Центрування тексту */
+}
